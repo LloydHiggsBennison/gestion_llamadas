@@ -1,0 +1,12 @@
+{
+  "name": "gestion_llamadas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Guía de llamadas y consulta documental para Carmen Montero",
+  "scripts": {
+    "check": "node scripts/check.cjs",
+    "test": "node tests/document-knowledge.test.cjs",
+    "start": "node scripts/serve.cjs"
+  },
+  "engines": { "node": ">=20" }
+}
