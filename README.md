@@ -4,7 +4,8 @@ Página de apoyo para Carmen Montero: guía paso a paso de llamadas, consulta de
 
 ## Funciones
 
-- Recorrido guiado según la respuesta del cliente.
+- Recorrido de 15 etapas según la respuesta del cliente: preparación, saludo, aviso de grabación, escucha, datos básicos, presentación, beneficios, prima, condiciones, declaración de salud, corroboración en el sistema autorizado, conformidad, medio de pago, comunicaciones y despedida.
+- Guion completo para copiar o descargar, adaptado de diez fotografías de guiones de otros agentes, con notas sobre las diferencias respecto de las fichas.
 - Fichas, comparativa y manejo de objeciones.
 - Primas hospitalarias en UF y pesos tal como aparecen en la ficha.
 - Asistente de consulta con referencias a las páginas de los PDF.
@@ -36,3 +37,11 @@ Importar este repositorio con el nombre de proyecto `gestion_llamadas`. La confi
 Se mantienen solo durante la sesión en memoria del navegador. No se envían a un servidor ni se guardan tras recargar. Copiar o descargar el resumen antes de iniciar otra llamada si se necesita conservarlo. Las fuentes tipográficas se cargan desde Google Fonts; las consultas del asistente se procesan localmente.
 
 Las fichas comerciales no reemplazan las condiciones completas de una póliza. Los guiones son sugerencias de redacción; los datos de producto proceden de las fichas aportadas.
+
+## Guiones fotografiados
+
+`dist/call-flow.js` mantiene la secuencia de conversación y las observaciones sobre las diez imágenes aportadas en `/imagenes`. No se publican las fotografías originales. Las dos tablas hospitalarias se conservan como referencias separadas (ficha al 01/01/2026 y guion con UF hasta 09/08/2026), sin recalcular pesos. El inicio de los tramos de edad de la tabla oncológica está recortado en la fotografía, por lo que no se asignan primas oncológicas por edad.
+
+La ficha y las imágenes discrepan en edades, algunos valores, medicamentos y otras condiciones. Las diferencias se muestran en la guía antes de formalizar. Los beneficios de campaña requieren confirmación operativa; los datos de identificación, salud, declaración, aceptación y medio de pago se tramitan por el canal autorizado. La web no graba, cobra ni registra consentimientos contractuales.
+
+El asistente de consulta sigue utilizando las dos fichas PDF; los guiones se emplean para la llamada guiada y sus notas de referencia.
